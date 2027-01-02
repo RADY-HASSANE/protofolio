@@ -465,10 +465,14 @@ a.cx-link-card:hover {
 
 /* Footer */
 .cx-footer {
+  width: 100%;
+  border-top: 1px solid var(--line);
+}
+
+.cx-footer-inner {
   width: min(1240px, calc(100% - 48px));
   margin-inline: auto;
   padding: 20px 0 28px;
-  border-top: 1px solid var(--line);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -525,7 +529,7 @@ a.cx-link-card:hover {
 
 @media (max-width: 700px) {
   .cx-layout,
-  .cx-footer {
+  .cx-footer-inner {
     width: calc(100% - 32px);
   }
   .cx-layout {
@@ -543,7 +547,7 @@ a.cx-link-card:hover {
   .cx-form-card {
     padding: 20px;
   }
-  .cx-footer {
+  .cx-footer-inner {
     flex-direction: column;
     align-items: flex-start;
     gap: 8px;
